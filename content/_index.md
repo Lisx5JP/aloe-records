@@ -1,6 +1,6 @@
 ## Aloe News
 
-**releases soon:** 
+**releases now:** 
 
 Alone-014 | Hunter Brown - D2D_1
 
