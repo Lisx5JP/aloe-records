@@ -10,9 +10,9 @@ Aloú-001 | Manfred Werder - \[ envelopes of world ages ] (2026- )
 
 **next event:**
 
-on-site #40 | Yoshiki Ichihara, Jin Guo + Zhu Wenbo
+on-site #41 | mind fiber, Sun Yizhou, Ciao Costa Campos
 
-![](/images/uploads/on-site-40.jpeg)
+![](/images/uploads/on-site-41.jpeg)
 
 - - -
 
