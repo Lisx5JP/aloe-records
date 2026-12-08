@@ -1,7 +1,7 @@
 ---
 title: Aloe on-site 40
 slug: "281126"
-date: 2026-11-23
+date: 2026-11-28
 series: on-site
 description: Yoshiki Ichihara, Jin Guo + Zhu Wenbo
 ---
