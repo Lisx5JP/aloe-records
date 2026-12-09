@@ -1,7 +1,7 @@
 ---
 title: Aloe on-site 41
 slug: "111226"
-date: 2026-12-08
+date: 2026-12-09
 series: on-site
 description: mind fiber, Sun Yizhou, Ciao Costa Campos
 ---
